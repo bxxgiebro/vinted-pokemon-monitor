@@ -1604,10 +1604,6 @@
     "vinted-11013455252"
   ],
   "Prismatic Evolutions ETB": [
-    "vinted-10692707925",
-    "vinted-10692928849",
-    "vinted-10693260546",
-    "vinted-10694214543",
     "vinted-10694433058",
     "vinted-10694752670",
     "vinted-10695098351",
@@ -2403,7 +2399,11 @@
     "vinted-11014702584",
     "vinted-11014695992",
     "vinted-11015869740",
-    "vinted-11016150296"
+    "vinted-11016150296",
+    "vinted-11017753794",
+    "vinted-11017712780",
+    "vinted-11017704357",
+    "vinted-11017686190"
   ],
   "Prismatic Evolutions SPC": [
     "vinted-10349803875",
@@ -3208,7 +3208,6 @@
     "vinted-11004480050"
   ],
   "Ascended Heroes ETB": [
-    "vinted-10875742802",
     "vinted-10875856167",
     "vinted-10875940191",
     "vinted-10875929365",
@@ -4007,6 +4006,7 @@
     "vinted-11015288374",
     "vinted-11015837533",
     "vinted-11016920924",
-    "vinted-11016944104"
+    "vinted-11016944104",
+    "vinted-11017764070"
   ]
 }
