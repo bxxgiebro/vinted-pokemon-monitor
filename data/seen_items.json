@@ -1,9 +1,5 @@
 {
   "Destined Rivals ETB": [
-    "vinted-11082071172",
-    "vinted-11082581671",
-    "vinted-11082629093",
-    "vinted-11082843588",
     "vinted-11082839225",
     "vinted-11082917868",
     "vinted-11082932549",
@@ -799,7 +795,11 @@
     "vinted-11208700276",
     "vinted-11208676220",
     "vinted-11214343699",
-    "vinted-11214329312"
+    "vinted-11214329312",
+    "vinted-11208802004",
+    "vinted-11214400964",
+    "vinted-11208705355",
+    "vinted-11208702724"
   ],
   "Destined Rivals Booster Box": [
     "vinted-10363135493",
@@ -1604,7 +1604,6 @@
     "vinted-11214195038"
   ],
   "Prismatic Evolutions ETB": [
-    "vinted-10954615450",
     "vinted-10956795981",
     "vinted-10959650234",
     "vinted-10960721236",
@@ -2403,7 +2402,8 @@
     "vinted-11210044372",
     "vinted-11213193489",
     "vinted-11213633843",
-    "vinted-11213884065"
+    "vinted-11213884065",
+    "vinted-11208796870"
   ],
   "Prismatic Evolutions SPC": [
     "vinted-10354649697",
@@ -3208,9 +3208,6 @@
     "vinted-11194740209"
   ],
   "Ascended Heroes ETB": [
-    "vinted-11121079274",
-    "vinted-11121075597",
-    "vinted-11121072270",
     "vinted-11121068845",
     "vinted-11121458227",
     "vinted-11111304459",
@@ -4007,6 +4004,9 @@
     "vinted-11213884065",
     "vinted-11214076155",
     "vinted-11214059916",
-    "vinted-11214265564"
+    "vinted-11214265564",
+    "vinted-11214444132",
+    "vinted-11214437489",
+    "vinted-11214395330"
   ]
 }
